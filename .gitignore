@@ -17,3 +17,4 @@ yaml-files/.env
 volumes/
 .idea/
 .vscode/
+properties/domain.properties

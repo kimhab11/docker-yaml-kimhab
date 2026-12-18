@@ -1,0 +1,9 @@
+services:
+  wls12:
+    image: container-registry.oracle.com/middleware/weblogic:12.2.1.4
+    container_name: wls12
+    ports:
+      - "7001:7001"
+      - "9002:9002"
+    # volumes:
+    #   - ./volumes/properties:/u01/oracle/properties:Z
